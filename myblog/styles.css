@@ -1,0 +1,569 @@
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-list {
+        flex-direction: column;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .header-container {
+        flex-direction: column; /* Элементы становятся вертикальными */
+        align-items: flex-start; /* Выравнивание элементов по левому краю */
+    }
+
+}
+
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5e1c8; 
+    color: #5c4033;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Container for logo and text */
+.header-container {
+    display: flex; /* Using Flexbox to align elements horizontally */
+    align-items: center; /* Vertically center the items */
+    justify-content: flex-start; /* Align items to the left */
+    padding: 10px 20px; 
+}
+
+/* Logo styling */
+.logo {
+    width: 50px;  
+    height: auto; 
+    margin-right: 15px; 
+}
+
+/* Heading styling */
+header h1 {
+    font-size: 20px; 
+    color: rgb(72, 53, 4); 
+    margin: 0; 
+}
+
+.quote {
+    font-style: italic;
+    font-size: 1.5em;
+    color: #654a22;
+    background-color: #ffffff;
+    padding: 20px;
+    border-left: 5px solid #7b5827;
+    margin: 20px 0;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation */
+nav {
+    background-color: #a67c52;
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: #d2b48c;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #8b5a2b;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: auto;
+}
+
+/* Contact Section */
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100vw; /* Full viewport width */
+    padding: 20px;
+    gap: 20px;
+    flex-wrap: wrap;  /* Allow items to wrap on smaller screens */
+    box-sizing: border-box;
+    margin: 0; /* Remove center alignment */
+}
+
+/* Optional: section wrapper if you want a full-width background */
+.contact-section {
+    width: 100vw;
+    background-color: #f1f1f1; /* Optional background */
+    padding: 30px 0;
+    box-sizing: border-box;
+}
+
+.contact-info, .contact-form {
+    width: 100%;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Responsive Styles for Small Screens */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column; /* Stack the columns vertically */
+        align-items: center;
+    }
+
+    .contact-info, .contact-form {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+/* Forms (Login & Registration) */
+.register-container,
+.login-container {
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.register-container h2,
+.login-form h2 {
+    margin-bottom: 20px;
+    color: #5c4033;
+}
+
+.register-container input,
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.register-container button,
+.login-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #8b5a2b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.register-container button:hover,
+.login-form button:hover {
+    background-color: #52a664;
+}
+
+/* Register Link */
+.register-link {
+    margin-top: 15px;
+}
+
+.register-link a {
+    color: #8b5a2b;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+/* Centering the Review Form */
+.review-form {
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Headings */
+.review-form h2 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 1.8em;
+}
+
+/* Input Fields */
+.review-form input,
+.review-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Submit Button */
+.review-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #8b5a2b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.review-form button:hover {
+    background-color: #45a059;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .review-form {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .review-form h2 {
+        font-size: 1.5em;
+    }
+
+    .review-form input,
+    .review-form textarea {
+        font-size: 14px;
+    }
+
+    .review-form button {
+        font-size: 16px;
+    }
+}
+
+
+/*style for services*/
+/* Style for the service description paragraphs */
+.services p {
+    font-size: 1.2em;
+    color: #000000;
+    line-height: 1.5;
+    font-family: Arial, sans-serif; 
+    margin-bottom: 12px;
+}
+
+/* Style for the list items inside the service list */
+.service-list li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px; /* Increased space between list items */
+}
+
+/* Style for the titles inside the service list items */
+.service-list li strong {
+    font-size: 1.8em;
+    color: #2C3E50;
+    margin-bottom: 15px; /* Added spacing between the title and the image */
+}
+
+/* Style for the images inside the service list items */
+.service-list li img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease, filter 0.3s ease; /* Smooth transition for scaling and brightness change */
+}
+
+/* Hover effect for images */
+.service-image:hover {
+    transform: scale(1.1); /* Enlarge the image when hovered */
+    filter: brightness(1.2); /* Make the image brighter on hover */
+}
+
+/* Style for the image when clicked */
+.service-image.clicked {
+    transform: scale(1.1); /* Keep the image enlarged when clicked */
+    filter: brightness(1.2); /* Keep the image brighter after the click */
+}
+
+/* Style for the links in the service section */
+.service-link {
+    text-decoration: none; 
+    display: block; /* Make the entire link clickable */
+    text-align: center; 
+}
+
+/* Style for the strong text inside service links */
+.service-link strong {
+    font-size: 1.3em;
+    display: block;
+    margin-bottom: 10px;
+    color: #333; 
+}
+
+/* Change color of the strong text when hovered */
+.service-link:hover strong {
+    color: #5d3205; /* Change the text color on hover */
+}
+
+/* Style for reviews */
+.reviews {
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.reviews h2 {
+    font-size: 1.8em;
+    text-align: left;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.reviews p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    border-left: 4px solid #8D6E63; /* Simple left border to mark reviews */
+    padding-left: 10px; /* Space between border and text */
+}
+
+.reviews p strong {
+    display: block;
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+/* Style for blog */
+.blog {
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.blog h2 {
+    font-size: 1.8em;
+    text-align: left;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.blog-list {
+    list-style: none;
+    padding: 0;
+}
+
+.blog-list li {
+    margin-bottom: 20px;
+}
+
+.blog-list h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.blog-list p {
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+.blog-list a {
+    font-size: 1em;
+    color: #007BFF; /* Link color */
+    text-decoration: none;
+}
+
+.blog-list a:hover {
+    text-decoration: underline;
+}
+
+.blog-form {
+    background-color: #f9f9f9;
+    padding: 30px;
+    margin: 40px auto;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.blog-form h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.blog-form label {
+    font-weight: bold;
+    color: #555;
+}
+
+.blog-form input[type="text"],
+.blog-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.blog-form button {
+    background-color: #9f5f00;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.blog-form button:hover {
+    background-color: #45a049;
+}
+
+/* Style for contact */
+.contact {
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.contact h2 {
+    font-size: 1.8em;
+    text-align: left;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.contact-info p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.contact-info a {
+    color: #007BFF; /* Link color for email */
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/*about me style*/
+.lawyer-photo {
+    width: 250px; 
+    height: auto; 
+    border-radius: 10px; /* Add rounded corners */
+    display: block; /* Make the image a block element */
+    margin: 20px auto; /* Center the image */
+}
+/*legal services style*/
+
+.legal-services img {
+    width: 100%;
+    max-width: 280px; /* Slightly smaller */
+    display: block;
+    margin: 10px auto; /* Reduced margin */
+    border-radius: 5px;
+}
+.legal-services h3 {
+    font-size: 1.3em; 
+    margin-top: 3px; 
+    margin-bottom: 2px; 
+}
+.legal-services {
+    font-size: 1.1em;
+    line-height: 1.4; /* Slightly tighter line spacing */
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+/* review php style*/
+
+.reviews-section {
+    width: 100%; 
+    max-width: 100%; 
+    margin: 0 auto; 
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box; /* Для правильного расчета ширины с учетом паддингов */
+}
+
+.review {
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.review p {
+    font-size: 1.2em;
+}
+
+.review strong {
+    color: #333;
+    font-size: 1.1em;
+}
+/* Style for the logout link (as a regular element) */
+.logout-link {
+    color: white; /* Text color */
+    text-decoration: none; /* Remove underline */
+    font-size: 18px; /* Font size */
+    font-weight: bold; /* Make the text bold */
+    padding: 10px 20px; /* Padding to match other header items */
+    transition: color 0.3s ease; /* Smooth color transition on hover */
+}
+
+/* Hover effect for logout link */
+.logout-link:hover {
+    color: #d2b48c; /* Change color when hovered */
+}
+
